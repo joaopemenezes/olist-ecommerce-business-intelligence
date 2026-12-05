@@ -25,15 +25,15 @@ Regra financeira: o valor dos produtos corresponde à soma de price, sem incluir
 ## Tecnologias utilizadas
 
 | Tecnologia | Aplicação |
-|---|---|
-| Python | Exploração, tratamento, validação e preparação dos dados |
-| Pandas | Manipulação e análise de tabelas |
-| PostgreSQL | Armazenamento e modelagem relacional |
-| SQL | Consultas, agregações, validações e análises |
-| Power BI | Modelagem semântica e visualização de dados |
-| DAX | Desenvolvimento de medidas e indicadores |
-| Power Query | Conexão e preparação de dados para o relatório |
-| GitHub | Organização e apresentação do projeto |
+
+ Python - Exploração, tratamento, validação e preparação dos dados |
+ Pandas - Manipulação e análise de tabelas |
+ PostgreSQL - Armazenamento e modelagem relacional |
+ SQL - Consultas, agregações, validações e análises |
+ Power BI - Modelagem semântica e visualização de dados |
+ DAX - Desenvolvimento de medidas e indicadores |
+ Power Query - Conexão e preparação de dados para o relatório |
+ GitHub - Organização e apresentação do projeto |
 
 #Metodologia
 
