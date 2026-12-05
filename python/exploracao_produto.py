@@ -23,9 +23,12 @@ print("Produtos sem categoria:", categorias_nulas)
 base_itens = pd.read_csv(
     "data/raw/olist_order_items_dataset.csv"
 )
-itens_sem_produto = ~base_produtos["product_id"].isin(base_itens["product_id"])
-print("Itens sem produto correspodente")
-print(itens_sem_produto.sum())
+itens_sem_produto = ~base_itens["product_id"].isin(
+    base_produtos["product_id"]
+)
+
+print("Itens sem produto correspondente:",
+      itens_sem_produto.sum())
 
 # Integrar itens com categorias dos produtos
 itens_categoria = base_itens.merge(
@@ -129,21 +132,6 @@ print(
 )
 
 
-
-# Criar a dimensão de clientes
-dim_cliente = base_clientes[
-    [
-        "customer_id",
-        "customer_unique_id",
-        "customer_zip_code_prefix",
-        "customer_city",
-        "customer_state"
-    ]
-].copy()
-
-# Verificar a estrutura
-print("Dimensões:", dim_cliente.shape)
-print("Colunas:", dim_cliente.columns.tolist())
 
 
 
