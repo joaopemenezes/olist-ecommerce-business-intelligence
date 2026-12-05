@@ -131,9 +131,8 @@ O relatório desenvolvido apresenta:
 - Top 10 categorias.
 - Segmentações por estado e ano.
 - Interações entre gráficos e indicadores.
-
 Arquivo do relatório: powerbi/Olist_BI_Dashboard.pbix
-
+![Dashboard Olist - Visão Geral](docs/dashboard_visao_geral.png)
 ## Estrutura do projeto
 
  Pasta ou arquivo | Conteúdo 
