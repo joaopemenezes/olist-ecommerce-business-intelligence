@@ -1,0 +1,21 @@
+
+# Dados originais e processados
+data/raw/
+data/processed/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Configurações e credenciais locais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.tmp
+*.log
